@@ -1,10 +1,12 @@
-const CACHE = 'kids-chores-v1';
+const CACHE = 'kids-chores-v2';
 
 const PRECACHE = [
   './',
   './index.html',
   './js/state.js',
   './manifest.json',
+  './icons/icon-192.png',
+  './icons/icon-512.png',
   './shared/css/style.css',
   './shared/js/ui.js',
   './shared/js/home.js',
